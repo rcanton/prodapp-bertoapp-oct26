@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "exportedAt": "2026-12-02T16:53:26.222Z",
+  "exportedAt": "2026-12-02T17:58:24.188Z",
   "data": {
     "prodapp_scripts": [
       {
@@ -425,6 +425,31 @@
             "color": "#334155",
             "finish": "satin",
             "visible": true
+          },
+          {
+            "id": "char_mx6dd8s1",
+            "name": "Berto",
+            "kind": "character-card",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "color": "#6366f1",
+            "finish": "matte",
+            "visible": true,
+            "characterId": "1792607186622",
+            "height": 1.75
           }
         ],
         "camera": {
@@ -466,7 +491,7 @@
         },
         "id": "s3d_1796230396363_fgy3o",
         "createdAt": 1796230396363,
-        "updatedAt": 1796230396363
+        "updatedAt": 1796230716565
       }
     ],
     "prodapp_artifacts": [
@@ -3607,6 +3632,8 @@
     },
     "prodapp_sync_prefs": {
       "mode": "remind",
+      "remindMinutes": 30,
+      "autoMinutes": 15,
       "autoIntervalSec": 300
     },
     "prodapp_voice_mux_mode": "replace",
