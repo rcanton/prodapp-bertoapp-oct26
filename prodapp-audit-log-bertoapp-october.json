@@ -1,10 +1,37 @@
 {
   "version": 1,
-  "exportedAt": "2026-12-02T16:53:32.865Z",
+  "exportedAt": "2026-12-02T17:58:30.457Z",
   "projectId": "138f6cc3-a0ba-4ab6-8cb0-5b7edf0e465a",
   "projectName": "BertoApp-October",
-  "count": 257,
+  "count": 260,
   "events": [
+    {
+      "type": "edit",
+      "email": "admin@robertocanton.altostrat.com",
+      "action": "3D Studio Scene: updated 1",
+      "detail": "{\"key\":\"prodapp_studio3d_scenes\",\"created\":[],\"updated\":[\"s3d_1796230396363_fgy3o\"],\"deleted\":[]}",
+      "projectId": "138f6cc3-a0ba-4ab6-8cb0-5b7edf0e465a",
+      "projectName": "BertoApp-October",
+      "ts": "2026-12-02T16:58:36.589Z"
+    },
+    {
+      "type": "edit",
+      "email": "admin@robertocanton.altostrat.com",
+      "action": "3D Studio Scene: updated 1",
+      "detail": "{\"key\":\"prodapp_studio3d_scenes\",\"created\":[],\"updated\":[\"s3d_1796230396363_fgy3o\"],\"deleted\":[]}",
+      "projectId": "138f6cc3-a0ba-4ab6-8cb0-5b7edf0e465a",
+      "projectName": "BertoApp-October",
+      "ts": "2026-12-02T16:58:35.377Z"
+    },
+    {
+      "type": "edit",
+      "email": "admin@robertocanton.altostrat.com",
+      "action": "3D Studio Scene: updated 1",
+      "detail": "{\"key\":\"prodapp_studio3d_scenes\",\"created\":[],\"updated\":[\"s3d_1796230396363_fgy3o\"],\"deleted\":[]}",
+      "projectId": "138f6cc3-a0ba-4ab6-8cb0-5b7edf0e465a",
+      "projectName": "BertoApp-October",
+      "ts": "2026-12-02T16:57:57.202Z"
+    },
     {
       "type": "edit",
       "email": "admin@robertocanton.altostrat.com",
