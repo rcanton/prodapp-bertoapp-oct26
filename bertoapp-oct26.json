@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "exportedAt": "2026-12-02T16:01:31.463Z",
+  "exportedAt": "2026-12-02T16:53:26.222Z",
   "data": {
     "prodapp_scripts": [
       {
@@ -327,6 +327,146 @@
         "scriptId": "1db40e4f-dff5-40c0-8dce-d3eb8e6392a7",
         "projection": "panorama",
         "prompt": "Equirectangular 360-degree panoramic HDRI photograph of Scene 1 — SCENE 1: THE CRISIS - INT. DIMLY LIT CORPORATE HQ / COMMAND CENTER – DAY, formatted as a seamless horizontal wraparound environment. Unwrapped spherical projection, VR180, extreme ultra-wide angle, severe lens distortion. Empty location — no people, no characters, no humans, no figures, no silhouettes. A corporate command center features polished concrete flooring, exposed dark industrial ceiling rafters, and concrete pillar supports flanked by glass-paneled partition walls. In the center sits an executive workstation desk cluttered with multi-monitor setups, a laptop displaying vibrant error diagnostics, towering stacks of physical spreadsheets, and scattered red-alert printouts. Overhead fluorescent strip fixtures are dimmed low, casting moody shadows across the room while cool blue and amber LED glow emanates from server towers in the background. Time of day: Day. Atmosphere: Panicked, dramatic, comedic. The scene should read left-to-right as a continuous wrap — zero seams on left and right edges, they must match perfectly. Strictly period-accurate to the era stated in the description: no vehicles, buildings, signage, or technology from any other era than the one described. Cinematic lighting, hyper-detailed, photorealistic, 8k resolution. Environment only, completely empty of any living beings."
+      }
+    ],
+    "prodapp_studio3d_scenes": [
+      {
+        "name": "Hero Product Studio",
+        "templateId": "product-hero",
+        "objects": [
+          {
+            "id": "pedestal-1",
+            "name": "Stone Pedestal",
+            "kind": "pedestal",
+            "position": [
+              0,
+              0.25,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1.15,
+              1,
+              1.15
+            ],
+            "color": "#1e293b",
+            "finish": "matte",
+            "visible": true
+          },
+          {
+            "id": "bottle-1",
+            "name": "Hero Product Bottle",
+            "kind": "bottle",
+            "position": [
+              0,
+              1.4,
+              0
+            ],
+            "rotation": [
+              0,
+              18,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "color": "#f5c542",
+            "finish": "gold",
+            "visible": true
+          },
+          {
+            "id": "accent-orb",
+            "name": "Glass Accent Orb",
+            "kind": "sphere",
+            "position": [
+              1.25,
+              0.45,
+              0.55
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              0.72,
+              0.72,
+              0.72
+            ],
+            "color": "#e0f2fe",
+            "finish": "glass",
+            "visible": true
+          },
+          {
+            "id": "arch-1",
+            "name": "Backdrop Arch",
+            "kind": "backdrop-arch",
+            "position": [
+              0,
+              0,
+              -2.6
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1.15,
+              1.15,
+              1
+            ],
+            "color": "#334155",
+            "finish": "satin",
+            "visible": true
+          }
+        ],
+        "camera": {
+          "position": [
+            1.7,
+            2.05,
+            5.4
+          ],
+          "target": [
+            0,
+            1.2,
+            0
+          ],
+          "focalLengthMm": 85,
+          "fStop": 2.2,
+          "dofEnabled": true,
+          "aspectRatio": "16:9",
+          "move": "orbit-right"
+        },
+        "lighting": {
+          "preset": "golden-hour",
+          "intensity": 1.15,
+          "ambientStrength": 0.3
+        },
+        "environment": {
+          "floorStyle": "wet-slate",
+          "floorColor": "#12161f",
+          "backgroundColor": "#191412",
+          "transparentBackground": false,
+          "usePanorama": false,
+          "panoramaRotationDeg": 0,
+          "panoramaStrength": 1.1
+        },
+        "renderDefaults": {
+          "quality": "studio",
+          "fps": 24,
+          "durationSec": 3,
+          "exportBlend": false
+        },
+        "id": "s3d_1796230396363_fgy3o",
+        "createdAt": 1796230396363,
+        "updatedAt": 1796230396363
       }
     ],
     "prodapp_artifacts": [
@@ -3470,8 +3610,31 @@
       "autoIntervalSec": 300
     },
     "prodapp_voice_mux_mode": "replace",
-    "prodapp_custom_image_models": [],
-    "prodapp_custom_video_models": [],
+    "prodapp_custom_image_models": [
+      {
+        "id": "nano-banana-pro-preview",
+        "label": "Nano Banana Pro",
+        "summary": "New Preview image model",
+        "description": "Gemini 3 Pro Image Preview",
+        "stage": "preview"
+      }
+    ],
+    "prodapp_custom_video_models": [
+      {
+        "id": "gemini-omni-1.2-flash",
+        "label": "Gemini Omni 1.2 Flash (GA)",
+        "audio": true,
+        "refImages": true,
+        "resolutions": [
+          "360p",
+          "720p",
+          "1080p",
+          "4k"
+        ],
+        "defaultResolution": "360p",
+        "stage": "ga"
+      }
+    ],
     "prodapp_custom_text_models": [
       {
         "id": "gemini-3.5-transcribe",
@@ -3562,6 +3725,48 @@
         "label": "Gemini 3.8 Live Extended Thinking",
         "summary": "New GA text & multimodal model",
         "description": "Gemini 3.8 Live Extended Thinking",
+        "stage": "ga"
+      },
+      {
+        "id": "gemini-4-carbon",
+        "label": "Gemini 4 Carbon",
+        "summary": "New GA text & multimodal model",
+        "description": "Gemini 4 Carbon",
+        "stage": "ga"
+      },
+      {
+        "id": "gemini-4-hydrogen",
+        "label": "Gemini 4 Hydrogen",
+        "summary": "New GA text & multimodal model",
+        "description": "Gemini 4 Hydrogen",
+        "stage": "ga"
+      },
+      {
+        "id": "gemini-4-live",
+        "label": "Gemini 4 Live",
+        "summary": "New GA text & multimodal model",
+        "description": "Gemini 4 Live",
+        "stage": "ga"
+      },
+      {
+        "id": "gemini-4-live-translate",
+        "label": "Gemini 4 Live Translate",
+        "summary": "New GA text & multimodal model",
+        "description": "Gemini 4 Live Translate",
+        "stage": "ga"
+      },
+      {
+        "id": "gemini-4-neon",
+        "label": "Gemini 4 Neon",
+        "summary": "New GA text & multimodal model",
+        "description": "Gemini 4 Neon",
+        "stage": "ga"
+      },
+      {
+        "id": "gemini-decision-1",
+        "label": "Gemini Decision 1",
+        "summary": "New GA text & multimodal model",
+        "description": "Gemini Decision 1",
         "stage": "ga"
       }
     ],
