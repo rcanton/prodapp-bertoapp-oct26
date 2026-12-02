@@ -1,10 +1,19 @@
 {
   "version": 1,
-  "exportedAt": "2026-12-02T16:01:41.357Z",
+  "exportedAt": "2026-12-02T16:53:32.865Z",
   "projectId": "138f6cc3-a0ba-4ab6-8cb0-5b7edf0e465a",
   "projectName": "BertoApp-October",
-  "count": 256,
+  "count": 257,
   "events": [
+    {
+      "type": "edit",
+      "email": "admin@robertocanton.altostrat.com",
+      "action": "3D Studio Scene: created 1",
+      "detail": "{\"key\":\"prodapp_studio3d_scenes\",\"created\":[\"s3d_1796230396363_fgy3o\"],\"updated\":[],\"deleted\":[]}",
+      "projectId": "138f6cc3-a0ba-4ab6-8cb0-5b7edf0e465a",
+      "projectName": "BertoApp-October",
+      "ts": "2026-12-02T16:53:16.409Z"
+    },
     {
       "detail": "{\"key\":\"video:4dd4cf2b-c0a7-4c44-9bc7-e5bad3b321d7\",\"stage\":\"08-animation\",\"from\":\"draft\",\"to\":\"approved\",\"version\":1}",
       "type": "approval",
