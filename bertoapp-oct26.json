@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "exportedAt": "2026-12-02T17:58:24.188Z",
+  "exportedAt": "2026-12-02T19:10:21.104Z",
   "data": {
     "prodapp_scripts": [
       {
@@ -331,6 +331,117 @@
     ],
     "prodapp_studio3d_scenes": [
       {
+        "name": "Shot Blocking Stage",
+        "templateId": "shot-blocking",
+        "objects": [
+          {
+            "id": "prop-table",
+            "name": "Blocking Prop / Mark",
+            "kind": "cube",
+            "position": [
+              0,
+              0.45,
+              -0.4
+            ],
+            "rotation": [
+              0,
+              12,
+              0
+            ],
+            "scale": [
+              1.4,
+              0.9,
+              0.8
+            ],
+            "color": "#475569",
+            "finish": "matte",
+            "visible": true
+          },
+          {
+            "id": "char_mx6i0if2",
+            "name": "Berto",
+            "kind": "character-card",
+            "position": [
+              -1.9,
+              0,
+              -0.25
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "color": "#6366f1",
+            "finish": "matte",
+            "visible": true,
+            "characterId": "1792607186622",
+            "height": 1.75
+          }
+        ],
+        "camera": {
+          "position": [
+            0,
+            1.43,
+            6.35
+          ],
+          "target": [
+            0,
+            0.96,
+            0
+          ],
+          "focalLengthMm": 35,
+          "fStop": 5.6,
+          "dofEnabled": false,
+          "aspectRatio": "16:9",
+          "move": "push-in"
+        },
+        "lighting": {
+          "preset": "studio-3point",
+          "intensity": 1.05,
+          "ambientStrength": 0.4
+        },
+        "environment": {
+          "floorStyle": "concrete",
+          "floorColor": "#374151",
+          "backgroundColor": "#14161f",
+          "transparentBackground": false,
+          "usePanorama": true,
+          "panoramaRotationDeg": 0,
+          "panoramaStrength": 1.15,
+          "linkedPanoramaSceneId": "1792609275086"
+        },
+        "renderDefaults": {
+          "quality": "studio",
+          "fps": 24,
+          "durationSec": 3,
+          "exportBlend": false
+        },
+        "id": "s3d_1796235859518_s7ros",
+        "createdAt": 1796235859518,
+        "updatedAt": 1796238601741,
+        "lastRender": {
+          "mode": "still",
+          "source": "blender",
+          "renderedAt": 1796238601669,
+          "engine": "CYCLES",
+          "device": "CPU",
+          "blenderVersion": "4.2.9 LTS",
+          "renderMs": 84012,
+          "resolution": [
+            1280,
+            720
+          ],
+          "imageRef": "idb-img:studio3d_s3d_1796235859518_s7ros_still_1796238601669"
+        },
+        "linkedSceneId": "1792609275086",
+        "linkedSceneName": "Scene 2 — SCENE 2: THE POWER OF THE \"ANALYZE\" VISION - INT. THE WAR ROOM – DAY"
+      },
+      {
         "name": "Hero Product Studio",
         "templateId": "product-hero",
         "objects": [
@@ -491,7 +602,21 @@
         },
         "id": "s3d_1796230396363_fgy3o",
         "createdAt": 1796230396363,
-        "updatedAt": 1796230716565
+        "updatedAt": 1796234470562,
+        "lastRender": {
+          "mode": "still",
+          "source": "blender",
+          "renderedAt": 1796234470507,
+          "engine": "CYCLES",
+          "device": "CPU",
+          "blenderVersion": "4.2.9 LTS",
+          "renderMs": 129848,
+          "resolution": [
+            1280,
+            720
+          ],
+          "imageRef": "idb-img:studio3d_s3d_1796230396363_fgy3o_still_1796234470507"
+        }
       }
     ],
     "prodapp_artifacts": [
